@@ -1,4 +1,4 @@
-# 🧹 Data Quality Analysis — World Layoffs Dataset
+# Data Quality Analysis — World Layoffs Dataset
 
 > SQL-based data quality analysis: identifying duplicates, null values, anomalies and data standardization
 
